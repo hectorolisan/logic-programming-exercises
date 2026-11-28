@@ -1,4 +1,4 @@
-# Topics 19, 20, 25, 26 and 36
+# Topics 19, 20, 25, 26, 36 and 38
 -r base.txt
 seaborn
 bokeh

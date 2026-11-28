@@ -1,4 +1,4 @@
-# Topics 01-18, 27 and 30-35, 37
+# Topics 01-18, 27, 30-35, 37 and 39
 ipykernel
 pytest
 hypothesis
