@@ -45,6 +45,8 @@ TEMAS = {
     "35-procesamiento-de-senales": "Procesamiento de señales",
     "36-procesamiento-de-lenguaje": "Procesamiento de lenguaje natural",
     "37-optimizacion": "Optimización",
+    "38-procesamiento-de-imagen": "Procesamiento de imagen",
+    "39-criptografia": "Criptografía",
 }
 NIVELES = ("Básico", "Intermedio", "Avanzado")
 

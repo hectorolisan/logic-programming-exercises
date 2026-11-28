@@ -1,6 +1,6 @@
 # Índice de ejercicios
 
-2116 ejercicios en 224 notebooks. Generado con `python scripts/index.py`.
+2547 ejercicios en 256 notebooks. Generado con `python scripts/index.py`.
 
 La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) o, si no lo indica, de su posición dentro del tema.
 
@@ -20,8 +20,9 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | [Intermedio](src/02-cadenas/02-intermedio.ipynb) | Intermedio | 13 |
 | [Avanzado](src/02-cadenas/03-avanzado.ipynb) | Avanzado | 10 |
 | [Preguntas y variantes](src/02-cadenas/04-preguntas-y-variantes.ipynb) | Intermedio | 18 |
-| [Retos de cadenas](src/02-cadenas/05-retos-de-cadenas.ipynb) | Avanzado | 16 |
+| [Retos de cadenas](src/02-cadenas/05-retos-de-cadenas.ipynb) | Intermedio | 16 |
 | [Cifrados y transformaciones](src/02-cadenas/06-cifrados-y-transformaciones.ipynb) | Avanzado | 18 |
+| [Conversiones y formato de texto](src/02-cadenas/07-conversiones-y-formato-de-texto.ipynb) | Avanzado | 14 |
 
 ## Condicionales
 
@@ -136,15 +137,18 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | [Fechas](src/12-clases-objetos/03-fechas.ipynb) | Básico | 9 |
 | [Videoclub](src/12-clases-objetos/04-videoclub.ipynb) | Básico | 5 |
 | [Estructuras lineales](src/12-clases-objetos/05-estructuras-lineales.ipynb) | Básico | 10 |
-| [Estructuras jerárquicas](src/12-clases-objetos/06-estructuras-jerarquicas.ipynb) | Intermedio | 12 |
+| [Estructuras jerárquicas](src/12-clases-objetos/06-estructuras-jerarquicas.ipynb) | Básico | 12 |
 | [Python moderno](src/12-clases-objetos/07-python-moderno.ipynb) | Intermedio | 12 |
 | [Estructuras avanzadas](src/12-clases-objetos/08-estructuras-avanzadas.ipynb) | Intermedio | 12 |
 | [Patrones y principios SOLID](src/12-clases-objetos/09-patrones-y-solid.ipynb) | Intermedio | 13 |
 | [Tipos algebraicos](src/12-clases-objetos/10-tipos-algebraicos.ipynb) | Intermedio | 14 |
-| [Polinomios](src/12-clases-objetos/11-polinomios.ipynb) | Avanzado | 13 |
-| [TAD de pilas y colas](src/12-clases-objetos/12-tad-pilas-y-colas.ipynb) | Avanzado | 16 |
+| [Polinomios](src/12-clases-objetos/11-polinomios.ipynb) | Intermedio | 13 |
+| [TAD de pilas y colas](src/12-clases-objetos/12-tad-pilas-y-colas.ipynb) | Intermedio | 16 |
 | [TAD de conjuntos](src/12-clases-objetos/13-tad-conjuntos.ipynb) | Avanzado | 14 |
 | [Descriptores y metaclases](src/12-clases-objetos/14-descriptores-y-metaclases.ipynb) | Avanzado | 13 |
+| [Problemas de listas enlazadas](src/12-clases-objetos/15-listas-enlazadas.ipynb) | Avanzado | 15 |
+| [Problemas de árboles binarios](src/12-clases-objetos/16-problemas-de-arboles-binarios.ipynb) | Avanzado | 13 |
+| [Tablas hash, montículos y cachés](src/12-clases-objetos/17-estructuras-avanzadas.ipynb) | Avanzado | 11 |
 
 ## Algoritmos básicos
 
@@ -154,12 +158,16 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | [Algoritmo de Euclides](src/13-algoritmos-basicos/02-euclides.ipynb) | Básico | 6 |
 | [Union-Find (conjuntos disjuntos)](src/13-algoritmos-basicos/03-union-find.ipynb) | Básico | 6 |
 | [Codificación de Huffman](src/13-algoritmos-basicos/04-huffman.ipynb) | Básico | 5 |
-| [Algoritmos voraces](src/13-algoritmos-basicos/05-algoritmos-voraces.ipynb) | Intermedio | 9 |
+| [Algoritmos voraces](src/13-algoritmos-basicos/05-algoritmos-voraces.ipynb) | Básico | 9 |
 | [Divide y vencerás](src/13-algoritmos-basicos/06-divide-y-venceras.ipynb) | Intermedio | 5 |
 | [Aritmética modular y primos](src/13-algoritmos-basicos/07-aritmetica-modular-y-primos.ipynb) | Intermedio | 6 |
-| [Números especiales y sucesiones](src/13-algoritmos-basicos/08-numeros-especiales-y-sucesiones.ipynb) | Avanzado | 15 |
-| [Cálculo numérico](src/13-algoritmos-basicos/09-calculo-numerico.ipynb) | Avanzado | 13 |
-| [Miscelánea numérica](src/13-algoritmos-basicos/10-miscelanea-numerica.ipynb) | Avanzado | 18 |
+| [Números especiales y sucesiones](src/13-algoritmos-basicos/08-numeros-especiales-y-sucesiones.ipynb) | Intermedio | 15 |
+| [Cálculo numérico](src/13-algoritmos-basicos/09-calculo-numerico.ipynb) | Intermedio | 13 |
+| [Miscelánea numérica](src/13-algoritmos-basicos/10-miscelanea-numerica.ipynb) | Intermedio | 18 |
+| [Cálculo numérico avanzado](src/13-algoritmos-basicos/11-calculo-numerico-avanzado.ipynb) | Avanzado | 14 |
+| [Teoría de números avanzada](src/13-algoritmos-basicos/12-teoria-de-numeros-avanzada.ipynb) | Avanzado | 16 |
+| [Retos tipo Project Euler](src/13-algoritmos-basicos/13-retos-tipo-project-euler.ipynb) | Avanzado | 13 |
+| [Planificación de procesos](src/13-algoritmos-basicos/14-planificacion-de-procesos.ipynb) | Avanzado | 13 |
 
 ## Búsqueda
 
@@ -180,14 +188,15 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | [Ordenación por selección (selection sort)](src/15-ordenacion/02-seleccion.ipynb) | Básico | 4 |
 | [Ordenación por inserción (insertion sort)](src/15-ordenacion/03-insercion.ipynb) | Básico | 4 |
 | [Ordenación por conteo (counting sort)](src/15-ordenacion/04-counting-sort.ipynb) | Básico | 4 |
-| [Ordenación por mezcla (merge sort)](src/15-ordenacion/05-merge-sort.ipynb) | Intermedio | 4 |
+| [Ordenación por mezcla (merge sort)](src/15-ordenacion/05-merge-sort.ipynb) | Básico | 4 |
 | [Ordenación rápida (quick sort)](src/15-ordenacion/06-quick-sort.ipynb) | Intermedio | 4 |
 | [Ordenación por montículo (heap sort)](src/15-ordenacion/07-heap-sort.ipynb) | Intermedio | 4 |
 | [Shell sort](src/15-ordenacion/08-shell-sort.ipynb) | Intermedio | 4 |
-| [Radix sort](src/15-ordenacion/09-radix-sort.ipynb) | Avanzado | 4 |
+| [Radix sort](src/15-ordenacion/09-radix-sort.ipynb) | Intermedio | 4 |
 | [Bucket sort](src/15-ordenacion/10-bucket-sort.ipynb) | Avanzado | 4 |
 | [Ordenar con `sorted`](src/15-ordenacion/11-ordenar-con-sorted.ipynb) | Avanzado | 6 |
 | [Mezcla de k listas y Timsort](src/15-ordenacion/12-mezcla-de-k-listas-y-timsort.ipynb) | Avanzado | 12 |
+| [Otras ordenaciones](src/15-ordenacion/13-otras-ordenaciones.ipynb) | Avanzado | 15 |
 
 ## Arrays
 
@@ -204,11 +213,13 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | [Sumas de prefijos](src/16-arrays/09-sumas-de-prefijos.ipynb) | Intermedio | 5 |
 | [Operaciones de bits](src/16-arrays/10-operaciones-de-bits.ipynb) | Intermedio | 6 |
 | [Algoritmo de Rabin-Karp](src/16-arrays/11-rabin-karp.ipynb) | Intermedio | 5 |
-| [Algoritmo Z](src/16-arrays/12-algoritmo-z.ipynb) | Avanzado | 5 |
+| [Algoritmo Z](src/16-arrays/12-algoritmo-z.ipynb) | Intermedio | 5 |
 | [Algoritmo de Manacher](src/16-arrays/13-manacher.ipynb) | Avanzado | 4 |
 | [Pila monótona](src/16-arrays/14-pila-monotona.ipynb) | Avanzado | 11 |
 | [Arrays de diferencias y sumas de prefijos 2D](src/16-arrays/15-arrays-de-diferencias-y-prefijos-2d.ipynb) | Avanzado | 11 |
 | [Sparse table](src/16-arrays/16-sparse-table.ipynb) | Avanzado | 10 |
+| [Bits y códigos binarios](src/16-arrays/17-bits-y-codigos-binarios.ipynb) | Avanzado | 14 |
+| [Problemas de arrays avanzados](src/16-arrays/18-problemas-de-arrays-avanzados.ipynb) | Avanzado | 11 |
 
 ## Grafos
 
@@ -220,18 +231,21 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | [Algoritmo de Dijkstra](src/17-grafos/04-dijkstra.ipynb) | Básico | 4 |
 | [Algoritmo de Bellman-Ford](src/17-grafos/05-bellman-ford.ipynb) | Básico | 4 |
 | [Algoritmo de Floyd-Warshall](src/17-grafos/06-floyd-warshall.ipynb) | Básico | 4 |
-| [Algoritmo de Kruskal](src/17-grafos/07-kruskal.ipynb) | Intermedio | 4 |
+| [Algoritmo de Kruskal](src/17-grafos/07-kruskal.ipynb) | Básico | 4 |
 | [Algoritmo de Prim](src/17-grafos/08-prim.ipynb) | Intermedio | 5 |
 | [Algoritmo A*](src/17-grafos/09-a-estrella.ipynb) | Intermedio | 5 |
 | [Grafo bipartito](src/17-grafos/10-grafo-bipartito.ipynb) | Intermedio | 4 |
 | [Componentes fuertemente conexas](src/17-grafos/11-componentes-fuertemente-conexas.ipynb) | Intermedio | 4 |
 | [Puentes y puntos de articulación](src/17-grafos/12-puentes-y-puntos-de-articulacion.ipynb) | Intermedio | 4 |
-| [Camino euleriano](src/17-grafos/13-camino-euleriano.ipynb) | Avanzado | 4 |
-| [Flujo máximo](src/17-grafos/14-flujo-maximo.ipynb) | Avanzado | 4 |
+| [Camino euleriano](src/17-grafos/13-camino-euleriano.ipynb) | Intermedio | 4 |
+| [Flujo máximo](src/17-grafos/14-flujo-maximo.ipynb) | Intermedio | 4 |
 | [Propiedades de grafos](src/17-grafos/15-propiedades-de-grafos.ipynb) | Avanzado | 13 |
 | [Emparejamiento bipartito](src/17-grafos/16-emparejamiento-bipartito.ipynb) | Avanzado | 11 |
 | [Ancestro común más bajo](src/17-grafos/17-ancestro-comun.ipynb) | Avanzado | 10 |
 | [Algoritmo de Borůvka](src/17-grafos/18-boruvka.ipynb) | Avanzado | 10 |
+| [Centralidad y PageRank](src/17-grafos/19-centralidad-y-pagerank.ipynb) | Avanzado | 15 |
+| [Flujo avanzado y algoritmo de Johnson](src/17-grafos/20-flujo-avanzado-y-johnson.ipynb) | Avanzado | 15 |
+| [Emparejamiento estable y aproximaciones](src/17-grafos/21-emparejamiento-estable-y-aproximaciones.ipynb) | Avanzado | 15 |
 
 ## Programación dinámica
 
@@ -248,11 +262,13 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | [Subsecuencia palindrómica más larga](src/18-programacion-dinamica/09-subsecuencia-palindromica-mas-larga.ipynb) | Intermedio | 5 |
 | [Multiplicación de matrices encadenada](src/18-programacion-dinamica/10-multiplicacion-de-matrices-encadenada.ipynb) | Intermedio | 5 |
 | [Caminos en una rejilla](src/18-programacion-dinamica/11-caminos-en-rejilla.ipynb) | Intermedio | 5 |
-| [Viajante con máscaras de bits (Held-Karp)](src/18-programacion-dinamica/12-viajante-con-mascaras-de-bits.ipynb) | Avanzado | 5 |
+| [Viajante con máscaras de bits (Held-Karp)](src/18-programacion-dinamica/12-viajante-con-mascaras-de-bits.ipynb) | Intermedio | 5 |
 | [Problemas variados de programación dinámica](src/18-programacion-dinamica/13-problemas-variados.ipynb) | Avanzado | 10 |
 | [Programación dinámica en árboles](src/18-programacion-dinamica/14-programacion-dinamica-en-arboles.ipynb) | Avanzado | 11 |
 | [Programación dinámica de dígitos](src/18-programacion-dinamica/15-programacion-dinamica-de-digitos.ipynb) | Avanzado | 10 |
 | [Programación dinámica de intervalos](src/18-programacion-dinamica/16-programacion-dinamica-de-intervalos.ipynb) | Avanzado | 11 |
+| [Más problemas de programación dinámica](src/18-programacion-dinamica/17-mas-problemas-de-programacion-dinamica.ipynb) | Avanzado | 11 |
+| [Programación dinámica con máscaras y embaldosados](src/18-programacion-dinamica/18-programacion-dinamica-con-mascaras-y-embaldosados.ipynb) | Avanzado | 12 |
 
 ## NumPy y pandas
 
@@ -273,7 +289,8 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | [Dibujos y funciones](src/20-visualizacion/01-dibujos-y-funciones.ipynb) | Básico | 6 |
 | [Matplotlib](src/20-visualizacion/02-matplotlib.ipynb) | Básico | 8 |
 | [Gráficas con librerías](src/20-visualizacion/03-graficas-con-librerias.ipynb) | Intermedio | 6 |
-| [Gráficas científicas](src/20-visualizacion/04-graficas-cientificas.ipynb) | Avanzado | 11 |
+| [Gráficas científicas](src/20-visualizacion/04-graficas-cientificas.ipynb) | Intermedio | 11 |
+| [Fractales](src/20-visualizacion/05-fractales.ipynb) | Avanzado | 12 |
 
 ## Web y APIs
 
@@ -314,9 +331,12 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | --- | --- | ---: |
 | [Regresión](src/25-machine-learning/01-regresion.ipynb) | Básico | 9 |
 | [Clasificación](src/25-machine-learning/02-clasificacion.ipynb) | Básico | 10 |
-| [Clustering y validación](src/25-machine-learning/03-clustering-y-validacion.ipynb) | Intermedio | 8 |
+| [Clustering y validación](src/25-machine-learning/03-clustering-y-validacion.ipynb) | Básico | 8 |
 | [Pipelines y preprocesado](src/25-machine-learning/04-pipelines-y-preprocesado.ipynb) | Intermedio | 13 |
-| [Reducción de dimensión y anomalías](src/25-machine-learning/05-reduccion-de-dimension-y-anomalias.ipynb) | Avanzado | 13 |
+| [Reducción de dimensión y anomalías](src/25-machine-learning/05-reduccion-de-dimension-y-anomalias.ipynb) | Intermedio | 13 |
+| [Redes neuronales desde cero](src/25-machine-learning/06-redes-neuronales-desde-cero.ipynb) | Intermedio | 13 |
+| [Modelos clásicos desde cero](src/25-machine-learning/07-modelos-clasicos-desde-cero.ipynb) | Avanzado | 13 |
+| [Agrupamiento y reglas desde cero](src/25-machine-learning/08-agrupamiento-y-reglas-desde-cero.ipynb) | Avanzado | 12 |
 
 ## Simulación y probabilidad
 
@@ -325,7 +345,8 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | [Monte Carlo](src/26-simulacion-y-probabilidad/01-monte-carlo.ipynb) | Básico | 10 |
 | [Paseos aleatorios y cadenas de Markov](src/26-simulacion-y-probabilidad/02-paseos-aleatorios-y-markov.ipynb) | Básico | 10 |
 | [Inferencia y remuestreo](src/26-simulacion-y-probabilidad/03-inferencia-y-remuestreo.ipynb) | Intermedio | 12 |
-| [Metaheurísticas](src/26-simulacion-y-probabilidad/04-metaheuristicas.ipynb) | Avanzado | 11 |
+| [Metaheurísticas](src/26-simulacion-y-probabilidad/04-metaheuristicas.ipynb) | Intermedio | 11 |
+| [Autómatas, riesgo y probabilidad exacta](src/26-simulacion-y-probabilidad/05-automatas-riesgo-y-probabilidad-exacta.ipynb) | Avanzado | 14 |
 
 ## Retos
 
@@ -363,6 +384,7 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | --- | --- | ---: |
 | [Primitivas y polígonos](src/30-geometria-computacional/01-primitivas-y-poligonos.ipynb) | Básico | 12 |
 | [Envolventes y barridos](src/30-geometria-computacional/02-envolventes-y-barridos.ipynb) | Intermedio | 12 |
+| [Rasterización y búsqueda espacial](src/30-geometria-computacional/03-rasterizacion-y-busqueda-espacial.ipynb) | Avanzado | 14 |
 
 ## Inteligencia artificial clásica
 
@@ -370,6 +392,7 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | --- | --- | ---: |
 | [Búsqueda con adversario](src/31-ia-clasica/01-busqueda-con-adversario.ipynb) | Básico | 12 |
 | [Restricciones y lógica](src/31-ia-clasica/02-restricciones-y-logica.ipynb) | Intermedio | 12 |
+| [Aprendizaje por refuerzo y lógica difusa](src/31-ia-clasica/03-aprendizaje-por-refuerzo-y-logica-difusa.ipynb) | Avanzado | 16 |
 
 ## Intérpretes y compiladores
 
@@ -391,6 +414,7 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | --- | --- | ---: |
 | [Tries y arrays de sufijos](src/34-algoritmos-de-cadenas/01-tries-y-arrays-de-sufijos.ipynb) | Básico | 13 |
 | [Autómatas, transformadas y alineamiento](src/34-algoritmos-de-cadenas/02-automatas-transformadas-y-alineamiento.ipynb) | Intermedio | 15 |
+| [Búsqueda de patrones y compresión](src/34-algoritmos-de-cadenas/03-busqueda-de-patrones-y-compresion.ipynb) | Avanzado | 15 |
 
 ## Procesamiento de señales
 
@@ -398,6 +422,7 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | --- | --- | ---: |
 | [Muestreo y espectro](src/35-procesamiento-de-senales/01-muestreo-y-espectro.ipynb) | Básico | 13 |
 | [Filtros y aplicaciones](src/35-procesamiento-de-senales/02-filtros-y-aplicaciones.ipynb) | Intermedio | 13 |
+| [Filtros IIR y características](src/35-procesamiento-de-senales/03-filtros-iir-y-caracteristicas.ipynb) | Avanzado | 15 |
 
 ## Procesamiento de lenguaje natural
 
@@ -405,6 +430,7 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | --- | --- | ---: |
 | [Texto, frecuencias y TF-IDF](src/36-procesamiento-de-lenguaje/01-texto-frecuencias-y-tf-idf.ipynb) | Básico | 12 |
 | [Modelos de lenguaje y clasificación](src/36-procesamiento-de-lenguaje/02-modelos-de-lenguaje-y-clasificacion.ipynb) | Intermedio | 12 |
+| [Etiquetado y tokenización](src/36-procesamiento-de-lenguaje/03-etiquetado-y-tokenizacion.ipynb) | Avanzado | 13 |
 
 ## Optimización
 
@@ -412,3 +438,19 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | --- | --- | ---: |
 | [Optimización continua](src/37-optimizacion/01-optimizacion-continua.ipynb) | Básico | 14 |
 | [Programación lineal, entera y combinatoria](src/37-optimizacion/02-programacion-lineal-entera-y-combinatoria.ipynb) | Intermedio | 13 |
+| [Autodiferenciación y optimizadores](src/37-optimizacion/03-autodiferenciacion-y-optimizadores.ipynb) | Avanzado | 13 |
+
+## Procesamiento de imagen
+
+| Notebook | Dificultad | Ejercicios |
+| --- | --- | ---: |
+| [Filtros y morfología](src/38-procesamiento-de-imagen/01-filtros-y-morfologia.ipynb) | Básico | 14 |
+| [Bordes, transformaciones y texturas](src/38-procesamiento-de-imagen/02-bordes-transformaciones-y-texturas.ipynb) | Intermedio | 11 |
+
+## Criptografía
+
+| Notebook | Dificultad | Ejercicios |
+| --- | --- | ---: |
+| [Cifrados clásicos](src/39-criptografia/01-cifrados-clasicos.ipynb) | Básico | 12 |
+| [Criptografía moderna](src/39-criptografia/02-criptografia-moderna.ipynb) | Intermedio | 14 |
+| [Integridad y codificación](src/39-criptografia/03-integridad-y-codificacion.ipynb) | Avanzado | 13 |

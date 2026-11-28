@@ -10,8 +10,8 @@ from mkdocs.structure.nav import Navigation, Section, _add_parent_links, _add_pr
 # Menú por bloques sin renumerar las carpetas (renombrarlas rompería las URL publicadas)
 BLOQUES = {
     "Fundamentos de Python": range(1, 13),
-    "Algoritmos y estructuras de datos": [13, 14, 15, 16, 17, 18, 27, 30, 31, 32, 33, 34],
-    "Ciencia de datos": [19, 20, 22, 26, 35, 37],
+    "Algoritmos y estructuras de datos": [13, 14, 15, 16, 17, 18, 27, 30, 31, 32, 33, 34, 39],
+    "Ciencia de datos": [19, 20, 22, 26, 35, 37, 38],
     "Aplicaciones: web, datos e IA": [21, 23, 24, 25, 28, 29, 36],
 }
 
