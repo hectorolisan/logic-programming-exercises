@@ -1,6 +1,6 @@
 # Logic Programming Exercises
 
-- 2547 Python programming and logic exercises in 256 notebooks, solved and explained in Spanish
+- 2559 Python programming and logic exercises in 257 notebooks, solved and explained in Spanish
 - Organized by topic and ordered from easiest to hardest
 - Each exercise shows the statement followed by its solution, with outputs already rendered
 - Covers language fundamentals, data structures, classic algorithms (searching, sorting, arrays, graphs, backtracking, greedy, dynamic programming) and popular libraries (NumPy, pandas, Matplotlib, Flask, TensorFlow, Qiskit, LangChain...)
@@ -64,7 +64,7 @@ logic-programming-exercises/
 │   ├── 01-tipos-datos-simples/      # Variables, operators, expressions, binary representation
 │   ├── 02-cadenas/                  # Strings and string challenges (Morse, T9, spreadsheet columns, output formatting), classical ciphers, naming styles, numbers in words, justification and hyphenation
 │   ├── 03-condicionales/            # if / elif / else
-│   ├── 04-bucles/                   # for / while, traces, simulations, games, number series and text patterns
+│   ├── 04-bucles/                   # for / while, traces, simulations, games, number series and star, number and letter patterns
 │   ├── 05-listas-tuplas-conjuntos/  # Lists, tuples, sets, matrices, cellular automata, set methods and relations, binary relations
 │   ├── 06-diccionarios/             # Dictionaries, collections (Counter, defaultdict, OrderedDict, deque, namedtuple), nested dictionaries
 │   ├── 07-funciones/                # Functions, applications, board games (chess, checkers...) and exceptions
@@ -182,7 +182,7 @@ The statements are adapted and translated from:
 - [Top 50 Ejemplos y Ejercicios](https://ellibrodepython.com/ejemplos-ejercicios-python), El Libro De Python
 - [30 Days Of Python](https://github.com/Asabeneh/30-Days-Of-Python), Asabeneh Yetayeh. Data files are downloaded from its repository.
 - Classic algorithms list (arrays, basics, searching, sorting and graphs)
-- [retosdeprogramacion.com](https://retosdeprogramacion.com/ejercicios) (exercises, roadmap and mini challenges), Brais Moure (MoureDev); [PYnative Python exercises](https://pynative.com/python-exercises-with-solutions/); [Python exercises for beginners](https://machinelearningplus.com/python/python-exercises-beginner/), Machine Learning Plus; and [50 ejemplos de Python](https://github.com/ellibrodepython/50-ejemplos-python), El Libro De Python. Only the ideas are taken: statements and data are written from scratch
+- [retosdeprogramacion.com](https://retosdeprogramacion.com/ejercicios) (exercises, roadmap and mini challenges), Brais Moure (MoureDev); [PYnative Python exercises](https://pynative.com/python-exercises-with-solutions/) and [pattern programs](https://pynative.com/print-pattern-python-examples/); [star pattern programs](https://learn.modernagecoders.com/blog/star-pattern-programs-in-python), Modern Age Coders; [Python exercises for beginners](https://machinelearningplus.com/python/python-exercises-beginner/), Machine Learning Plus; and [50 ejemplos de Python](https://github.com/ellibrodepython/50-ejemplos-python), El Libro De Python. Only the ideas are taken: statements and data are written from scratch
 - *Python para todos*, Raúl González Duque ([CC BY 2.5 ES](https://creativecommons.org/licenses/by/2.5/es/)): topics for serialization, sockets and thread synchronization
 - *Ejercicios de programación con Python* (book, [CC BY-NC-SA 2.5 ES](https://creativecommons.org/licenses/by-nc-sa/2.5/es/)) and its [code repository](https://github.com/jaalonso/Ejercicios-Python) (GPL-3.0), José A. Alonso Jiménez, and [Edabit Python challenges](https://edabit.com/es/challenges/python3): only the ideas are taken; statements, data and solutions are written from scratch
 - [Curso de Python científico](https://github.com/hmedrano/curso-python-cientifico), Favio Medrano (MIT), and [Project Pythia AtmosCol-2023](https://projectpythia.org/AtmosCol-2023/) (Apache-2.0): NumPy, pandas and scientific plotting techniques with generated data

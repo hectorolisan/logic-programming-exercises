@@ -1,6 +1,6 @@
 # Índice de ejercicios
 
-2547 ejercicios en 256 notebooks. Generado con `python scripts/index.py`.
+2559 ejercicios en 257 notebooks. Generado con `python scripts/index.py`.
 
 La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) o, si no lo indica, de su posición dentro del tema.
 
@@ -40,8 +40,9 @@ La dificultad sale del nombre del notebook (`basico`, `intermedio`, `avanzado`) 
 | [Intermedio](src/04-bucles/02-intermedio.ipynb) | Intermedio | 15 |
 | [Avanzado](src/04-bucles/03-avanzado.ipynb) | Avanzado | 4 |
 | [Trazas y variantes](src/04-bucles/04-trazas-y-variantes.ipynb) | Intermedio | 15 |
-| [Simulaciones y juegos](src/04-bucles/05-simulaciones-y-juegos.ipynb) | Avanzado | 4 |
+| [Simulaciones y juegos](src/04-bucles/05-simulaciones-y-juegos.ipynb) | Intermedio | 4 |
 | [Números y patrones](src/04-bucles/06-numeros-y-patrones.ipynb) | Avanzado | 16 |
+| [Patrones de impresión](src/04-bucles/07-patrones-de-impresion.ipynb) | Avanzado | 12 |
 
 ## Listas, tuplas y conjuntos
 
